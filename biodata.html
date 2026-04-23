@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata</title>
+</head>
+<body>
+    <div id="output"></div>
+
+    <script>
+        // Data dengan type data yang tepat
+        const biodata = {
+            nama: "Ika",           // String
+            usia: 20,               // Number
+            hobi: ["badminton", "reading", "Cooking"], // Array
+            deskripsi: "Nama saya ika,saya berusia 20 tahun,saya mahasiswa di universitas Bina sarana Informatika jurusan informatika semester 4,hobi saya adalah badminton,reading dan cooking" // String  
+        };
+
+        // Format sesuai screenshot
+        const output = `Biodata
+
+Nama: ${biodata.nama}
+Usia: ${biodata.usia}
+Hobi: ${biodata.hobi.join(", ")}
+
+${biodata.deskripsi}`;
+
+        const outputDiv = document.getElementById("output");
+        outputDiv.textContent = output;
+        outputDiv.style.whiteSpace = "pre-wrap";
+    </script>
+</body>
+</html>
